@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: pfm
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/pfm1
+    username: postgres
+    password: 88100
+    driver-class-name: org.postgresql.Driver
+
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
+    schemas: public
+    lifecycle:
+       timeout-per-shutdown-phase: 30s
